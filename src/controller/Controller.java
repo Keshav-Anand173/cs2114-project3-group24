@@ -75,7 +75,12 @@ public class Controller {
         try {
             Party party = new Party(name, size);
             waitlist.enqueue(party);
+
+            int estimatedWait = waitlist.estimateWait(party);
+
             view.showMessage(party.getName() + " has been added to the waitlist.");
+
+            view.showMessage("Estimated wait: " + estimatedWait + " minutes.");
         } catch (IllegalArgumentException e) {
             view.showError(e.getMessage());
         }
