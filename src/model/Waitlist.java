@@ -76,6 +76,22 @@ public class Waitlist {
         return firstNode.party;
     }
 
+    public int estimateWait(Party party) {
+    Node current = firstNode;
+    int partiesAhead = 0;
+
+        while (current != null) {
+            if (current.party == party) {
+                return partiesAhead * 30;
+            }
+    
+            partiesAhead++;
+            current = current.next;
+        }
+    
+        throw new NoSuchElementException("Party not found in waitlist.");
+    }
+
     public boolean isEmpty() {
         return numberOfEntries == 0;
     }
