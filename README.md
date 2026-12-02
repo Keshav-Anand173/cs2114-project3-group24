@@ -71,8 +71,7 @@ design doc (zero/negative/oversized party, non-integer input, seating an
 empty waitlist, zero/negative table count, blank party name, seating with
 no open table, freeing an already-open table, and an out-of-range table ID).
 
-Estimated wait time and differently-sized tables are the stretch goals and
-are **not** implemented here, per the design doc's own scope split.
+We successfully implemented our stretch goal of estimated wait time in this repository and will showcase it during the demo. The different table sizes stretch goal we were not able to implement, but would be a great way to expand on the project in the future. 
 
 ## Reflection
 
